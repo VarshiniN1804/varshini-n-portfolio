@@ -1,0 +1,6 @@
+{
+  "name": "Pharm.D. Clinical Portfolio",
+  "description": "A modern personal portfolio for a Doctor of Pharmacy (Pharm.D.) professional specializing in clinical pharmacy and clinical research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
