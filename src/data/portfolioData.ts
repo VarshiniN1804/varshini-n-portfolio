@@ -19,7 +19,7 @@ export const portfolioData: PortfolioData = {
       'Pharm.D graduate from Srinivas College of Pharmacy, Mangaluru, combining hospital-based clinical pharmacy experience with scientific writing across original research, review articles, and case-based publications. Experienced in prescription auditing, medication chart review, drug–drug interaction assessment, ADR identification and reporting, and clinical data analysis—dedicated to advancing clinical research and drug safety through rigorous documentation and evidence-based care.',
     portraitUrl: './assets/aistudio/WhatsApp_Image_2026-12-05_at_17.20.41_7b48a224.jpeg',
     portraitAlt: 'Portrait of Dr. Varshini N., Pharm.D',
-    cvPath: './assets/aistudio/VarshiniN_CV_5e59bed4.pdf',
+    cvPath: './assets/aistudio/VarshiniN_CV_1a69d5eb.pdf',
     cvFileName: 'Dr_Varshini_N_PharmD_CV.pdf',
     email: 'nvarshini02@gmail.com',
   },
@@ -232,6 +232,7 @@ export const portfolioData: PortfolioData = {
       status: 'Published',
       abstract:
         'Presents three critically ill male patients (acute myeloid leukaemia with febrile neutropenia and Citrobacter urinary infection, relapsed acute promyelocytic leukaemia with febrile neutropenia/subarachnoid haemorrhage on concurrent amphotericin, and post-craniectomy ICU care following massive intracranial haemorrhage on twice-daily amikacin) who developed non-oliguric acute kidney injury with "Probable" Naranjo causality scores and serum creatinine trajectories before and after amikacin withdrawal, alongside mechanisms of proximal tubular acute tubular necrosis (megalin/cubilin uptake, lysosomal phospholipidosis/myeloid bodies, mitochondrial/ROS injury, tubular obstruction/backleak/reduced GFR), non-oliguric/electrolyte manifestations, compounding risk factors (divided dosing, synergistic nephrotoxins, hemodynamic instability), and prompt discontinuation for renal recovery.',
+      externalUrl: 'https://doi.org/10.5281/zenodo.25203819',
     },
     {
       id: 'pub-6',
@@ -259,6 +260,7 @@ export const portfolioData: PortfolioData = {
       status: 'Published',
       abstract:
         'Synthesizes literature on inherited pediatric neurometabolic disorders and CNS-directed therapies across established modalities and the CNS delivery gap (intravenous enzyme replacement therapy and immunogenicity/anti-drug antibodies, substrate reduction therapy and RNA/oligonucleotide approaches, pharmacological chaperones such as migalastat, hematopoietic stem cell transplantation and ex vivo lentiviral HSPC gene therapy), gene and genome therapies (AAV vectors including AAV9, intravenous vs. intrathecal vs. intracerebroventricular delivery, CRISPR-Cas9, base and prime editing, and durability/safety considerations), blood-brain barrier strategies (receptor-mediated transcytosis targeting transferrin receptors such as pabinafusp alfa, synthetic nanocarriers/LNPs, focused ultrasound with microbubbles, and extracellular vesicles), and clinical translation across representative conditions (MPS I, II, III, and VII, Krabbe disease, MLD, LAL-D, and NCL/CLN5), highlighting early/presymptomatic diagnosis, patient-centered outcomes, combination regimens, computational/AI tools, and long-term safety and health-system access.',
+      externalUrl: 'https://doi.org/10.5281/zenodo.25222826',
     },
     {
       id: 'pub-8',
@@ -272,6 +274,7 @@ export const portfolioData: PortfolioData = {
       status: 'Published',
       abstract:
         'Synthesizes literature and clinical trial/registry data through July 2026 on tividenofusp alfa (DNL310) for mucopolysaccharidosis type II (Hunter syndrome) across disease pathophysiology and clinical manifestations (IDS gene/iduronate-2-sulfatase deficiency, dermatan and heparan sulfate accumulation, TLR4-driven neuroinflammation, dysostosis multiplex, cardiorespiratory involvement, and progressive neuronopathic decline) and limitations of conventional intravenous ERT and HSCT, molecular engineering and pharmacodynamics (Enzyme Transport Vehicle / ETV platform fusing iduronate-2-sulfatase to an engineered Fc domain for transferrin receptor-1 / TfR1 receptor-mediated transcytosis across the BBB followed by mannose-6-phosphate uptake), clinical efficacy and target engagement (Phase 1/2 open-label findings including 91% CSF and 88% urinary heparan sulfate reductions, serum NfL declines, and cognitive/hearing/adaptive signals alongside ongoing Phase 2/3 COMPASS / NCT05371613), safety and immunogenicity (mild-to-moderate adverse events, absence of observed neurotoxicity or TfR1/iron disruption, and anti-drug antibody observations without apparent loss of biomarker activity), and future perspectives (translating biomarker clearance into long-term neurocognitive outcomes via ambispective studies and newborn screening).',
+      externalUrl: 'https://doi.org/10.5281/zenodo.25223241',
     },
     {
       id: 'pub-9',
@@ -285,6 +288,7 @@ export const portfolioData: PortfolioData = {
       status: 'Published',
       abstract:
         'Synthesizes literature on topical corticosteroid (TCS) misuse across behavioural and access-related drivers (self-medication, informal/non-specialist advice including advertisements, pharmacists, local practitioners, family/friends, beauticians/barbers, and reuse of prior prescriptions, alongside cosmetic and affordability/access factors), product and application patterns (potent agents such as clobetasol, fixed-dose combination products, indications like acne, melasma, depigmentation, and fungal infections, anatomical sites including face/flexures/genitals, duration, frequency, and prescription documentation gaps), cutaneous and potential systemic adverse effects (steroid acne, rosacea-like and perioral dermatitis, telangiectasia, atrophy, striae, pigmentary changes, hypertrichosis/hirsutism, infantile gluteal granuloma, and tinea incognito), and multi-stakeholder prevention and research priorities (prescriber, pharmacist/dispenser, patient counselling/fingertip unit, public-health/regulatory, and pharmacovigilance actions, plus standardized definitions and study designs).',
+      externalUrl: 'https://doi.org/10.5281/zenodo.25223604',
     },
   ],
 
