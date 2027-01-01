@@ -290,6 +290,48 @@ export const portfolioData: PortfolioData = {
         'Synthesizes literature on topical corticosteroid (TCS) misuse across behavioural and access-related drivers (self-medication, informal/non-specialist advice including advertisements, pharmacists, local practitioners, family/friends, beauticians/barbers, and reuse of prior prescriptions, alongside cosmetic and affordability/access factors), product and application patterns (potent agents such as clobetasol, fixed-dose combination products, indications like acne, melasma, depigmentation, and fungal infections, anatomical sites including face/flexures/genitals, duration, frequency, and prescription documentation gaps), cutaneous and potential systemic adverse effects (steroid acne, rosacea-like and perioral dermatitis, telangiectasia, atrophy, striae, pigmentary changes, hypertrichosis/hirsutism, infantile gluteal granuloma, and tinea incognito), and multi-stakeholder prevention and research priorities (prescriber, pharmacist/dispenser, patient counselling/fingertip unit, public-health/regulatory, and pharmacovigilance actions, plus standardized definitions and study designs).',
       externalUrl: 'https://doi.org/10.5281/zenodo.25223604',
     },
+    {
+      id: 'pub-10',
+      title:
+        'Free Bilirubin–Guided Risk Stratification to Optimize Phototherapy in Neonatal Hyperbilirubinemia: Implications for Clinical Outcomes and Patient Safety - An Ambispective Study',
+      publicationType: 'Original Research',
+      journal: 'International Journal of Research Publication and Reviews',
+      year: '2026',
+      dateLabel: 'Accepted: 31 December 2026',
+      focusLabel: 'Study Focus',
+      status: 'Accepted',
+      abstract:
+        "Evaluates an ambispective observational cohort of 20 neonates (≥ 35 weeks gestation) at a tertiary care hospital to compare clinical icterus (Kramer's scale) and standard Total Serum Bilirubin (TSB)-based phototherapy decisions against the potential role of free bilirubin-guided risk stratification, reporting clinical jaundice in 90% of neonates (55% moderate, 20% severe), a mean TSB of 12.8 ± 3.4 mg/dL across the 70% with available labs, a moderate positive TSB–icterus correlation (r = 0.68), 35% clinical-biochemical discordance, phototherapy in 65% of neonates (Phototherapy Appropriateness Index 65%, mean duration 26 ± 8 hours, 25–30% serial TSB reduction), comorbidities in 60% (mean Comorbidity Impact Score 3.2 ± 1.1), 30% missing TSB data, and no cases of acute bilirubin encephalopathy or kernicterus.",
+      externalUrl: 'https://doi.org/10.5281/zenodo.25857911',
+    },
+    {
+      id: 'pub-11',
+      title:
+        'Unlocking the potential of Neuroregeneration: CRISPR/Cas9 Assisted Stem Cell therapy in managing of Parkinson’s disease',
+      publicationType: 'Review Article',
+      journal: 'Journal Of Advance And Future Research',
+      year: '2026',
+      dateLabel: 'Accepted: October 19, 2026',
+      focusLabel: 'Review Focus',
+      status: 'Accepted',
+      abstract:
+        "Reviews preclinical, translational, and early-stage evidence on combining CRISPR/Cas9 gene editing with stem cell therapy (particularly iPSCs) for Parkinson's disease, highlighting correction of PD-associated mutations (SNCA, LRRK2, PINK1, PRKN/PARK2), improved survival, differentiation, and host integration of stem cell-derived dopaminergic neurons with motor recovery in models, dual cell-replacement and gene-correction benefits, and key barriers including off-target effects, blood–brain barrier delivery, immunogenicity, tumorigenesis, ethical/regulatory hurdles, and limited clinical translation.",
+      externalUrl: 'https://doi.org/10.5281/zenodo.23469206',
+    },
+    {
+      id: 'pub-12',
+      title:
+        'Predictive Determinants and Therapeutic Resolution Trajectories of Transient Tachypnea of the Newborn (TTNB): An Ambispective Analysis of Management Protocols and Stabilization Outcomes in Term Neonates',
+      publicationType: 'Original Research',
+      journal: 'Journal Of Advance And Future Research',
+      year: '2026',
+      dateLabel: 'Accepted: December, 2026',
+      focusLabel: 'Study Focus',
+      status: 'Accepted',
+      abstract:
+        'Evaluates an ambispective observational cohort of 15 term neonates (≥ 37 weeks gestation) with TTNB at a tertiary care hospital to assess perinatal predictors, diagnostic findings, respiratory/feeding management protocols, and stabilization outcomes, reporting a mean gestational age of 38.1 ± 1.0 weeks, mean birth weight of 3.01 ± 0.48 kg, 60% male infants, cesarean or instrumental deliveries in 66.7%, meconium-stained amniotic fluid in 33.3%, tachypnea in 100% (mean 74 ± 8 cycles/min), oxygen therapy in 73.3% (mean 28 ± 9 hours), a strong positive correlation between respiratory rate severity and stabilization duration (r = 0.81), mean NICU stay of 3.4 ± 1.2 days, initial NPO in 40%, and 100% transition to direct breastfeeding with complete clinical recovery.',
+      externalUrl: 'https://doi.org/10.5281/zenodo.25867684',
+    },
   ],
 
   achievements: [
