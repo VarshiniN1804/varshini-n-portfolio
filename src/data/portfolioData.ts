@@ -19,7 +19,7 @@ export const portfolioData: PortfolioData = {
       'Pharm.D graduate from Srinivas College of Pharmacy, Mangaluru, combining hospital-based clinical pharmacy experience with scientific writing across original research, review articles, and case-based publications. Experienced in prescription auditing, medication chart review, drug–drug interaction assessment, ADR identification and reporting, and clinical data analysis—dedicated to advancing clinical research and drug safety through rigorous documentation and evidence-based care.',
     portraitUrl: './assets/aistudio/WhatsApp_Image_2026-12-05_at_17.20.41_7b48a224.jpeg',
     portraitAlt: 'Portrait of Dr. Varshini N., Pharm.D',
-    cvPath: './assets/aistudio/VarshiniN_CV_1a69d5eb.pdf',
+    cvPath: './assets/aistudio/VarshiniN_CV_134e7a43.pdf',
     cvFileName: 'Dr_Varshini_N_PharmD_CV.pdf',
     email: 'nvarshini02@gmail.com',
   },
@@ -331,6 +331,20 @@ export const portfolioData: PortfolioData = {
       abstract:
         'Evaluates an ambispective observational cohort of 15 term neonates (≥ 37 weeks gestation) with TTNB at a tertiary care hospital to assess perinatal predictors, diagnostic findings, respiratory/feeding management protocols, and stabilization outcomes, reporting a mean gestational age of 38.1 ± 1.0 weeks, mean birth weight of 3.01 ± 0.48 kg, 60% male infants, cesarean or instrumental deliveries in 66.7%, meconium-stained amniotic fluid in 33.3%, tachypnea in 100% (mean 74 ± 8 cycles/min), oxygen therapy in 73.3% (mean 28 ± 9 hours), a strong positive correlation between respiratory rate severity and stabilization duration (r = 0.81), mean NICU stay of 3.4 ± 1.2 days, initial NPO in 40%, and 100% transition to direct breastfeeding with complete clinical recovery.',
       externalUrl: 'https://doi.org/10.5281/zenodo.25867684',
+    },
+    {
+      id: 'pub-13',
+      title:
+        'Semaglutide and Other GLP-1 Receptor Agonists: Clinical Efficacy and its Safety Review',
+      publicationType: 'Review Article',
+      journal: 'Journal Of Advance And Future Research',
+      year: '2026',
+      dateLabel: 'Accepted: 05 October, 2026',
+      focusLabel: 'Review Focus',
+      status: 'Accepted',
+      abstract:
+        "Reviews the mechanisms, clinical efficacy, and safety profile of semaglutide alongside other GLP-1 receptor agonists across obesity, type 1 and type 2 diabetes, cardiovascular disease, and exploratory neurodegenerative applications (including Parkinson's disease), highlighting incretin-mediated glycemic control, delayed gastric emptying, meta-analytic weight-loss outcomes with 2.4 mg weekly subcutaneous semaglutide (11.80% body weight, 4.5 kg/m² BMI, and 9.5 cm waist circumference reductions), cardiovascular risk reductions (SUSTAIN-6, PIONEER-6, and REWIND for dulaglutide), predominantly mild/self-limiting GI adverse events, contraindications (pancreatitis, medullary thyroid carcinoma, hypersensitivity), and needs for longer-term safety and access research.",
+      externalUrl: 'https://doi.org/10.5281/zenodo.22606790',
     },
   ],
 
